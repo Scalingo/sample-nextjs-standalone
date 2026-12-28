@@ -27,8 +27,5 @@
     "eslint-config-next": "^16.5.3",
     "postcss": "^8",
     "typescript": "7.1.2"
-  },
-  "resolutions": {
-    "minimatch": "^11.0.4"
   }
 }
